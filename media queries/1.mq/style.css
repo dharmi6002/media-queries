@@ -1,0 +1,109 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: brown;
+
+}
+
+.container{
+    justify-content: space-around;
+}
+
+.box{
+    height:100px;
+    width:100px;
+    border: 2px solid black;
+}
+
+/* latest syntax */
+
+@media(width<=400){ 
+     body{
+        background-color: aqua;
+
+    }
+    .container{
+        flex-direction: column;
+    }
+    
+}
+
+/* orientation */
+
+@media(orientation:landscape){
+    body{
+        background-color: blueviolet;
+    }
+    .container{
+        justify-content: space-between;
+        display: flex;
+    }
+    .box{
+        background-color: chocolate;
+    }
+}
+
+@media(orientation:portrait){
+    body{
+        background-color: rgb(53, 108, 87);
+    }
+    
+}
+
+/* @media(min-width:576px){
+    body{
+        background-color: aqua;
+    }
+    .box{
+        border: 2px solid black;
+    }
+    .container{
+        justify-content: space-evenly;
+    }
+} */
+
+/* @media(max-width:768px){
+    body{
+        background-color: deeppink;
+    }
+    .box{
+        border:2px solid black;
+    }
+    .container{
+        justify-content: space-evenly;
+    }
+} */
+
+/* both combine */
+
+/* @media(min-width:576px)and(max-width:768px){
+    body{
+        background-color:darkslategray ;
+    }
+
+    .box{
+        border:2px solid black;
+    }
+
+    .container{
+        justify-content: space-between;
+    }
+} */
+
+/* print screen */
+
+@media print and(max-width:768px){
+    body{
+        background-color: darkgoldenrod;
+   }
+   .box{
+    border:2px solid black;
+   }
+   .container{
+    justify-content: space-around;
+   }
+}
